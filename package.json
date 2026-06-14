@@ -1,0 +1,17 @@
+{
+  "name": "tg-lead-scraper",
+  "version": "1.0.0",
+  "description": "Telegram public group scraper for dev leads - notifies via Telegram bot",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "elysia": "^1.1.0",
+    "telegram": "^2.26.0",
+    "input": "^1.0.1"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}
